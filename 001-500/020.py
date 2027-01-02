@@ -24,4 +24,4 @@ class Solution(object):
                 if char == ']' and top != '[':
                     return False
 
-        return len(stack) == 0
+        return len(stack) == 0 1
